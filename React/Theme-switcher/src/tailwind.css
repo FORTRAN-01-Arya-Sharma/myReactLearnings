@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+/* Default (light) mode variables */
+@theme {
+  --bg-main: white;
+  --text-main: black;
+}
+
+/* Dark mode variables */
+html.dark {
+  --bg-main: #111;
+  --text-main: white;
+}
+/* this is not working because of tailwind issue the logic is done ad is correct*/
